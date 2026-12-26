@@ -4,11 +4,6 @@ name: Rust
 on:
   push:
     branches: [rust-next]
-  pull_request:
-    branches: [rust-next]
-  schedule:
-    - cron: "23 2 * * *"
-  workflow_dispatch:
 
 permissions:
   contents: read
