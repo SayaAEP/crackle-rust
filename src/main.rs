@@ -46,7 +46,7 @@ use update::{
 };
 use update::{check_update, upgrade, upgrade_install, version};
 
-const NIX_VERSION: &str = "26.05";
+const NIX_VERSION: &str = "26.11";
 const CRACKLE_BIN_ARCHIVE: &str =
     "https://gitlab.com/tuxecure/crackle-apt/cracklebin/-/archive/master/cracklebin-master.tar.gz";
 #[cfg(unix)]
